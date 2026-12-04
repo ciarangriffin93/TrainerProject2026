@@ -1,0 +1,20 @@
+[
+  {
+    "id": "1",
+    "name": "Nike Air Max 270",
+    "brand": "Nike",
+    "description": "Comfortable everyday trainers.",
+    "price": 120,
+    "image": "/images/nike-air-max.jpg",
+    "alt": "Nike Air Max 270 trainers"
+  },
+  {
+    "id": "2",
+    "name": "Adidas Ultraboost",
+    "brand": "Adidas",
+    "description": "Lightweight running trainers.",
+    "price": 140,
+    "image": "/images/adidas-ultraboost.jpg",
+    "alt": "Adidas Ultraboost trainers"
+  }
+]
