@@ -1,0 +1,38 @@
+
+<main class="shop-page">
+
+    <h1>Our Trainers</h1>
+
+    <p>Our collect of stylish and comfortable trainers.</p>
+
+    <section class="product-list">
+
+        {{#each products}}
+
+            <article class="product-card">
+
+                <img
+                    src="{{image}}"
+                    alt="{{alt}}"
+                    loading="lazy"
+                >
+
+                <h2>{{name}}</h2>
+
+                <p>{{description}}</p>
+
+                <p>Brand: {{brand}}</p>
+
+                <p>Price: {{euro price}}</p>
+
+                <a href="/product/{{id}}">
+                    View Product
+                </a>
+
+            </article>
+
+        {{/each}}
+
+    </section>
+
+</main>

@@ -1,20 +1,57 @@
+
 [
-  {
-    "id": "1",
-    "name": "Nike Air Max 270",
-    "brand": "Nike",
-    "description": "Comfortable everyday trainers.",
-    "price": 120,
-    "image": "/images/nike-air-max.jpg",
-    "alt": "Nike Air Max 270 trainers"
-  },
-  {
-    "id": "2",
-    "name": "Adidas Ultraboost",
-    "brand": "Adidas",
-    "description": "Lightweight running trainers.",
-    "price": 140,
-    "image": "/images/adidas-ultraboost.jpg",
-    "alt": "Adidas Ultraboost trainers"
-  }
+    {
+        "id": "1",
+        "name": "Nike Air Max 270",
+        "brand": "Nike",
+        "description": "Comfortable everyday trainers with a stylish design.",
+        "price": 120,
+        "image": "/images/nike-air-max.jpg",
+        "alt": "Nike Air Max 270 trainers"
+    },
+    {
+        "id": "2",
+        "name": "Adidas Ultraboost",
+        "brand": "Adidas",
+        "description": "Lightweight trainers designed for comfort and running.",
+        "price": 140,
+        "image": "/images/adidas-ultraboost.jpg",
+        "alt": "Adidas Ultraboost trainers"
+    },
+    {
+        "id": "3",
+        "name": "Nike Air Force 1",
+        "brand": "Nike",
+        "description": "Classic trainers suitable for everyday wear.",
+        "price": 110,
+        "image": "/images/nike-air-force-1.jpg",
+        "alt": "Nike Air Force 1 trainers"
+    },
+    {
+        "id": "4",
+        "name": "Adidas Superstar",
+        "brand": "Adidas",
+        "description": "Iconic trainers with a timeless design.",
+        "price": 95,
+        "image": "/images/adidas-superstar.jpg",
+        "alt": "Adidas Superstar trainers"
+    },
+    {
+        "id": "5",
+        "name": "Nike Dunk Low",
+        "brand": "Nike",
+        "description": "Modern casual trainers with a classic look.",
+        "price": 115,
+        "image": "/images/nike-dunk-low.jpg",
+        "alt": "Nike Dunk Low trainers"
+    },
+    {
+        "id": "6",
+        "name": "Adidas Gazelle",
+        "brand": "Adidas",
+        "description": "Comfortable casual trainers with a retro style.",
+        "price": 100,
+        "image": "/images/adidas-gazelle.jpg",
+        "alt": "Adidas Gazelle trainers"
+    }
 ]
