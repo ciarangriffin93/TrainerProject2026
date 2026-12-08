@@ -1,7 +1,6 @@
+<main class="container product-page">
 
-<main class="product-page">
-
-    <section class="product-details">
+    <section class="card-container">
 
         <div class="product-image">
             <img src="{{product.image}}" alt="{{product.alt}}">
@@ -17,7 +16,10 @@
 
             <p>Price: {{euro product.price}}</p>
 
-            <button type="button" class="add-to-cart">
+            <button
+                type="button"
+                class="add-to-cart"
+                data-product-id="{{product.id}}">
                 Add to Cart
             </button>
 
@@ -30,3 +32,4 @@
     </section>
 
 </main>
+

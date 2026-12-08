@@ -1,9 +1,8 @@
-
-<main class="shop-page">
+<main class="container shop-page">
 
     <h1>Our Trainers</h1>
 
-    <p>Our collect of stylish and comfortable trainers.</p>
+    <p>Our collection of stylish and comfortable trainers.</p>
 
     <section class="product-list">
 
@@ -11,23 +10,33 @@
 
             <article class="product-card">
 
-                <img
-                    src="{{image}}"
-                    alt="{{alt}}"
-                    loading="lazy"
-                >
+                <div class="product-image">
 
-                <h2>{{name}}</h2>
+                    <picture>
+                        <img
+                            src="{{image}}"
+                            alt="{{alt}}"
+                            loading="lazy"
+                        >
+                    </picture>
 
-                <p>{{description}}</p>
+                </div>
 
-                <p>Brand: {{brand}}</p>
+                <div class="product-info">
 
-                <p>Price: {{euro price}}</p>
+                    <h2>{{name}}</h2>
 
-                <a href="/product/{{id}}">
-                    View Product
-                </a>
+                    <p>{{description}}</p>
+
+                    <p>Brand: {{brand}}</p>
+
+                    <p>Price: {{euro price}}</p>
+
+                    <a href="/product/{{id}}">
+                        View Product
+                    </a>
+
+                </div>
 
             </article>
 
