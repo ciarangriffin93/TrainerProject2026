@@ -1,4 +1,3 @@
-
 // Get the cart from localStorage
 let cart = JSON.parse(localStorage.getItem('stepUpCart')) || [];
 

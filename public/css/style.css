@@ -183,6 +183,32 @@ body.site-body > main {
     background-color: #444;
 }
 
+.about-page {
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+.about-header {
+    margin-bottom: 40px;
+}
+
+.about-section {
+    margin-bottom: 30px;
+}
+
+.about-section h2 {
+    margin-bottom: 15px;
+}
+
+.about-section p,
+.about-section li {
+    line-height: 1.7;
+}
+
+.about-button {
+    margin-top: 40px;
+}
+
 /* Contact page */
 .form-page {
     max-width: 700px;
