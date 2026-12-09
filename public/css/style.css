@@ -209,6 +209,58 @@ body.site-body > main {
     margin-top: 40px;
 }
 
+.checkout-page {
+    max-width: 800px;
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+.checkout-page h1 {
+    margin-bottom: 15px;
+}
+
+.checkout-form {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    margin-top: 30px;
+}
+
+.checkout-form h2 {
+    margin-bottom: 25px;
+}
+
+.checkout-form .form-group {
+    margin-bottom: 20px;
+}
+
+.checkout-form label {
+    display: block;
+    margin-bottom: 8px;
+}
+
+.checkout-form input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.submit-button {
+    padding: 12px 25px;
+    background-color: #222;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.submit-button:hover {
+    background-color: #444;
+}
+
+
 /* Contact page */
 .form-page {
     max-width: 700px;
@@ -295,6 +347,10 @@ body.site-body > main {
 
     .product-image img {
         max-width: 100%;
+    }
+
+    .checkout-form {
+        padding: 20px;
     }
 
 }
