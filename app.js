@@ -176,6 +176,38 @@ app.get('/checkout', (req, res) => {
   console.log('checkout');
 });
 
+// LOGIN PAGE
+app.get('/login', (req, res) => {
+
+  const state = {
+    login: true
+  };
+
+  const head = {
+    title: 'Login - StepUp'
+  };
+
+  res.render('login', { state, head });
+
+  console.log('login');
+});
+
+// REGISTER PAGE
+app.get('/register', (req, res) => {
+
+  const state = {
+    register: true
+  };
+
+  const head = {
+    title: 'Register - StepUp'
+  };
+
+  res.render('register', { state, head });
+
+  console.log('register');
+});
+
 
 // API - sends the product list as JSON
 app.get('/api/products', (req, res) => {
