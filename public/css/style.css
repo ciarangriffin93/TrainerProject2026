@@ -21,22 +21,25 @@ body.site-body > main {
 
 /* Home page */
 .home-page {
-    padding-top: 40px;
-    padding-bottom: 40px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    text-align: center;
+}
+
+.home-page section {
+    width: 100%;
 }
 
 .home-page h1 {
-    font-size: 2.5rem;
-    font-weight: bold;
     margin-bottom: 20px;
 }
 
 .home-page h2 {
-    margin-bottom: 20px;
-}
-
-.home-page p {
-    line-height: 1.7;
+    margin-bottom: 15px;
 }
 
 .home-page .btn {
