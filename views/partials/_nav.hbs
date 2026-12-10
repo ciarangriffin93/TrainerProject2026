@@ -1,3 +1,4 @@
+<!--
 <nav class="navbar">
     
     <div class="container">
@@ -41,4 +42,75 @@
         </ul>
     
     </div>
+</nav>
+
+-->
+
+
+<nav class="navbar navbar-expand-lg navbar navbar-expand-lg stepup-navbar">
+
+    <div class="container-fluid home-item">
+
+        <a class="navbar-brand {{#if state.home}}active{{/if}}" href="/">
+            StepUp
+        </a>
+
+        <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+        >
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+
+                <li class="nav-item">
+                    <a class="nav-link {{#if state.shop}}active{{/if}}" href="/shop">
+                        Shop
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link {{#if state.about}}active{{/if}}" href="/about">
+                        About Us
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link {{#if state.contact}}active{{/if}}" href="/contact">
+                        Contact
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link {{#if state.login}}active{{/if}}" href="/login">
+                        Login
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link {{#if state.register}}active{{/if}}" href="/register">
+                        Register
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link {{#if state.cart}}active{{/if}}" href="/cart">
+                        Cart (<span data-cart-count>0</span>)
+                    </a>
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
 </nav>
