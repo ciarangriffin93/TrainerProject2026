@@ -13,12 +13,21 @@
                 <div class="product-image">
 
                     <picture>
-                        <img
-                            src="{{image}}"
-                            alt="{{alt}}"
-                            loading="lazy"
-                        >
-                    </picture>
+    <img
+        src="{{image}}"
+        srcset="
+            {{image}} 400w,
+            {{image}} 800w
+        "
+        sizes="
+            (max-width: 768px) 100vw,
+            (max-width: 992px) 50vw,
+            33vw
+        "
+        alt="{{alt}}"
+        loading="lazy"
+    >
+</picture>
 
                 </div>
 
