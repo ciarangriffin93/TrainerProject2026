@@ -23,7 +23,7 @@
         "brand": "Nike",
         "description": "Classic trainers suitable for everyday wear.",
         "price": 110,
-        "image": "/images/nike-air-force-1.jpg",
+        "image": "/images/nike-air0force-1.jpg",
         "alt": "Nike Air Force 1 trainers"
     },
     {
@@ -50,7 +50,7 @@
         "brand": "Adidas",
         "description": "Comfortable casual trainers with a retro style.",
         "price": 100,
-        "image": "/images/adidas-gazelle.jpg",
+        "image": "/images/adidas-gazella.jpg",
         "alt": "Adidas Gazelle trainers"
     }
 ]
