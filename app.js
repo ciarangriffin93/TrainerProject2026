@@ -4,6 +4,9 @@ const express = require('express');
 // load handlebars
 const exphbs = require('express-handlebars');
 
+const compression = require('compression');
+
+
 // instantiate express
 const app = express();
 
@@ -41,6 +44,7 @@ app.set('view engine', 'hbs');
 app.set('views', 'views');
 
 // where to find static files - CSS, images, JS
+app.use(compression());
 app.use(express.static('public'));
 
 
